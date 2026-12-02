@@ -68,3 +68,8 @@ h1 {
     height: auto;    
     margin: 0 auto;
 }
+
+a {
+    color: #E43A12;
+    text-decoration: none;
+}
