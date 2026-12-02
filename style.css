@@ -48,3 +48,18 @@ label {
 label[for="termos"] {
     display: inline;
 }
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.formulario-secao {
+  flex: 1;
+  padding: 40px;
+}
+
+.ilustracao-secao img {
+  max-width: 100%;
+  height: auto;
+}
