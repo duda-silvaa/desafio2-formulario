@@ -6,9 +6,33 @@
 body {
     min-height: 100vh;
     margin: 0;
-    background: linear-gradient(to right, #FFFFFF 0% 55%, #1D4ED8 55% 100%);
+    background: linear-gradient(to right, #FFFFFF 0% 55%, #2135A6 55% 100%);
     font-size: 16px;
     padding: 20px;
+}
+
+.pagina {
+    display: flex;
+    min-height: calc(100vh - 40px);
+}
+
+.coluna-esquerda {
+    width: 55%;
+}
+
+.coluna-direita {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 120px;
+}
+
+.ilustracao {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
 }
 
 input, select, button {
