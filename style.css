@@ -24,6 +24,7 @@ body {
     width: 45%;
     display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
     padding-top: 120px;
 }
@@ -52,6 +53,8 @@ label[for="termos"] {
 .container {
   display: flex;
   min-height: 100vh;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .formulario-secao {
@@ -60,12 +63,41 @@ label[for="termos"] {
 }
 
 .ilustracao-secao img {
-  max-width: 100%;
-  height: auto;
+    max-width: 100%;
+    padding: 16px 8px;
+    height: auto;
 }
 
 img {
   position: relative; 
   top: 0;
   right: 0;
+}
+
+p {
+    width: 100%;
+    max-width: 528px; 
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 16px; 
+    line-height: 150%;
+}
+
+h1 {
+    width: 100%;
+    max-width: 528px;      
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;      
+    font-size: 24px;     
+    line-height: 125%;    
+    margin-bottom: 8px;  
+}
+
+@import url('https://googleapis.com');
+
+.logo-trilhas {
+    display: block;
+    max-width: 212.25px;  
+    height: auto;    
+    margin: 0 auto;
 }
