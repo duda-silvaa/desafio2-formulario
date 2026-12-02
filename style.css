@@ -18,6 +18,7 @@ input, select, button {
 }
 
 label {
+    color: #57534E;
     display: block;
     margin-top: 12px;
     margin-bottom: 4px;
@@ -47,6 +48,7 @@ label[for="termos"] {
 
 p {
     width: 100%;
+    color: #57534E;
     max-width: 528px;
     font-weight: 400;
     font-size: 16px; 
@@ -55,6 +57,7 @@ p {
 
 h1 {
     width: 100%;
+    color: #292524;
     max-width: 528px;     
     font-weight: 600;      
     font-size: 24px;     
@@ -72,4 +75,51 @@ h1 {
 a {
     color: #E43A12;
     text-decoration: none;
+}
+
+input, select {
+    width: 100%;
+    max-width: 480px;
+    height: 44px;
+    padding: 10px 14px;
+    border: 1px solid #CCCCCC;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+#termos {
+    width: 16px;
+    height: 16px;
+}
+
+button[type="button"] {
+    background-color: #FFFFFF;
+    color: #E43A12;
+    border: 1px solid #E43A12;
+    border-radius: 8px;
+    padding: 12px 24px;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    background-color: #E43A12;
+    color: #FFFFFF;
+    border: 1px solid #E43A12;
+    border-radius: 8px;
+    padding: 12px 24px;
+    cursor: pointer;
+}
+
+.erro {
+    display: block;
+    color: #DC2626;
+    font-size: 14px;
+    margin-top: 4px;
+    line-height: 140%;
+}
+
+.invalido {
+    border: 2px solid #DC2626;
+    border-radius: 8px;
+    outline: none;
 }
