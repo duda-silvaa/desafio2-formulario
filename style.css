@@ -4,7 +4,9 @@
 }
 
 body {
-    background: #FFFFFF;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(to right, #FFFFFF 0% 55%, #1D4ED8 55% 100%);
     font-size: 16px;
     padding: 20px;
 }
